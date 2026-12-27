@@ -1,0 +1,27 @@
+
+# Python virtual environments
+.venv/
+.venv-cnn/
+venv/
+
+# Dataset (do not upload thousands of images)
+dataset/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+.vscode/
+
+# Temporary files
+*.log
+
+# Old model experiments (keep Version 2)
+models/emotion_cnn.keras
+models/emotion_cnn_v3.keras
+
+# Backup files
+src/train_model_v2.py
+app_deepface_backup.py
