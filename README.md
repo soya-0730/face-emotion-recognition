@@ -94,7 +94,7 @@ Note: The original Version 1 model weights were overwritten during later experim
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/soya-0730/face-emotion-recognition.git
 cd face-emotion-recognition
 ```
 
@@ -187,4 +187,5 @@ face-emotion-recognition/
 - Add image upload and prediction functionality.
 
 ## Author
+
 Soyansi Dalei
